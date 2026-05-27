@@ -16,5 +16,10 @@ namespace Sistema_Escolar
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            MessageBox.Show("Estructura inicial del sistema escolar");
+        }
     }
 }
